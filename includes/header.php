@@ -106,6 +106,11 @@ $collectionSearchPage = $SHOULD_USE_HARVESTPARAMS ? '/collections/index.php' : '
 						</a>
 					</li>
 					<li>
+						<a href="<?php echo $CLIENT_ROOT; ?>/misc/supporters.php">
+							<?= $LANG['SUPPORTERS']; ?>
+						</a>
+					</li>
+					<li>
 						<a href='<?= $CLIENT_ROOT ?>/sitemap.php'>
 							<?= $LANG['H_SITEMAP'] ?>
 						</a>

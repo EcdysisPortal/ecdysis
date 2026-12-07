@@ -14,5 +14,6 @@ $LANG['QSEARCH_SEARCH'] = 'Pesquisa rápida por táxon';
 $LANG['H_CLASSIC_SEARCH'] = 'Pesquisa Clássica';
 $LANG['H_NEW_SEARCH'] = 'Nova Pesquisa';
 $LANG['H_INVENTORIES'] = 'Listas de Verificação';
+$LANG['SUPPORTERS'] = 'Apoiadores';
 
 ?>
